@@ -1,80 +1,95 @@
 <div align="center">
 
-![Departures board](./departures.svg)
+# ◈ MISSION CONTROL
 
-# Sai Sripaad Valiveru
+**Sai Sripaad Valiveru** — real-world problems, shipped.
 
-**Real-world problems, shipped.** &nbsp;Â·&nbsp; Smart India Hackathon Grand Finale Finalist
+`SIH 2025 · GRAND FINALE FINALIST` &nbsp;·&nbsp; `FULL-STACK` &nbsp;·&nbsp; `OPEN TO MISSIONS`
 
 [@sripaadvaliveru](https://github.com/sripaadvaliveru)
 
 </div>
 
+![Mission Control HUD](./hud.svg)
+
+<div align="center">
+<sub>▲ This panel is <b>live</b> — a GitHub Action re-syncs it every 30 minutes with your
+real repository data (radar contacts, telemetry, last commit, current IST).</sub>
+</div>
+
 ---
 
-## âœˆ Now boarding
+## 📡 Current mission
 
-**SSV-001 Â· GOV-TECH / LEGAL METROLOGY** â€” the flagship.
+**SSV-001 · LEGAL METROLOGY** — the flagship, currently in flight.
 
-The *Smart Legal Metrology Verification System*, built for the **Ministry of Consumer
-Affairs, Food & Public Distribution**. Businesses register their instruments, inspectors
+The *Smart Legal Metrology Verification System* for the **Ministry of Consumer Affairs,
+Food & Public Distribution**. Businesses register their instruments, licensed inspectors
 verify them in the field from a mobile app, and every certificate carries a QR code that
-anyone â€” no login, no app â€” can scan to confirm it's genuine.
+anyone — no login, no app — can scan to confirm it is genuine.
 
-**Stack:** Spring Boot Â· React Â· React Native Â· PostgreSQL Â· Redis Â· Docker
+| | |
+| --- | --- |
+| **Programme** | Smart India Hackathon **2026** — problem `SIH26036` |
+| **Status** | 🟡 **SUBMITTED — RESULTS NOT YET DECLARED** |
+| **Stack** | Spring Boot · React · React Native · PostgreSQL · Redis · Docker |
+| **Links** | [Live site →](https://legal-metrology-six.vercel.app) · [Repository →](https://github.com/sripaadvaliveru/Legal_metrology) |
 
-**Status:** [Live â†’](https://legal-metrology-six.vercel.app) Â·
-[Repository â†’](https://github.com/sripaadvaliveru/Legal_metrology)
+> ⚠️ **Please note:** this is a 2026 entry. Its results are still pending — see
+> [Distinctions](#-distinctions) for the separate 2025 achievement.
 
-## Flight manifest
+## 🗺️ Mission log
 
-| FLIGHT | DESTINATION | GATE | STATUS | REPOSITORY |
-| --- | --- | --- | --- | --- |
-| SSV-001 | Gov-tech / Legal Metrology | JAVA | BOARDING | [Legal_metrology](https://github.com/sripaadvaliveru/Legal_metrology) |
-| SSV-002 | Developer tooling | PYTN | ON TIME | [repoforge](https://github.com/sripaadvaliveru/repoforge) |
-| SSV-003 | Client analytics | PYTN | ON TIME | [Client_sense](https://github.com/sripaadvaliveru/Client_sense) |
-| SSV-004 | Campus AI | PYTN | ON TIME | [campus_AI](https://github.com/sripaadvaliveru/campus_AI) |
-| SSV-005 | Civic technology | JSSC | ON TIME | [Civic_x-main](https://github.com/sripaadvaliveru/Civic_x-main) |
-| SSV-006 | Enterprise ERP | PYTN | DEPARTED | [odoo_hackathon](https://github.com/sripaadvaliveru/odoo_hackathon) |
-| SSV-007 | Trusted web platform | TSCR | DEPARTED | [trust_website](https://github.com/sripaadvaliveru/trust_website) |
-| SSV-008 | AI for Bharath | DOCS | DEPARTED | [AI-for-Bharath-KIRO-files-](https://github.com/sripaadvaliveru/AI-for-Bharath-KIRO-files-) |
-| SSV-009 | Java reference build | JAVA | PARKED | [Snakes_and_ladder](https://github.com/sripaadvaliveru/Snakes_and_ladder) |
+| ID | MISSION | DOMAIN | STATUS |
+| --- | --- | --- | --- |
+| SSV-001 | [Legal_metrology](https://github.com/sripaadvaliveru/Legal_metrology) | Gov-tech · Ministry of Consumer Affairs | SIH 2026 · awaiting results |
+| SSV-002 | [repoforge](https://github.com/sripaadvaliveru/repoforge) | Developer tooling | ACTIVE |
+| SSV-003 | [Client_sense](https://github.com/sripaadvaliveru/Client_sense) | Client analytics · MIT | ACTIVE |
+| SSV-004 | [campus_AI](https://github.com/sripaadvaliveru/campus_AI) | Campus AI | ACTIVE |
+| SSV-005 | [Civic_x-main](https://github.com/sripaadvaliveru/Civic_x-main) | Civic technology | ACTIVE |
+| SSV-006 | [odoo_hackathon](https://github.com/sripaadvaliveru/odoo_hackathon) | Enterprise hackathon | SHIPPED |
+| SSV-007 | [trust_website](https://github.com/sripaadvaliveru/trust_website) | Web | SHIPPED |
+| SSV-008 | [AI-for-Bharath-KIRO-files-](https://github.com/sripaadvaliveru/AI-for-Bharath-KIRO-files-) | Hackathon · spec & design | ARCHIVED |
+| SSV-009 | [Snakes_and_ladder](https://github.com/sripaadvaliveru/Snakes_and_ladder) | Java reference build | PARKED |
 
-**GATE** = primary language Â· **STATUS** updates as work progresses: BOARDING = in
-active development Â· ON TIME = healthy Â· DEPARTED = shipped Â· PARKED = resting.
+**Codeshares studied** (forks): [rocketride-server](https://github.com/sripaadvaliveru/rocketride-server) ·
+[open-glean](https://github.com/sripaadvaliveru/open-glean) · [nasiko](https://github.com/sripaadvaliveru/nasiko) ·
+[hydradb](https://github.com/sripaadvaliveru/hydradb) · [flexprice](https://github.com/sripaadvaliveru/flexprice)
 
-**Codeshares studied** (forks): [rocketride-server](https://github.com/sripaadvaliveru/rocketride-server) Â·
-[open-glean](https://github.com/sripaadvaliveru/open-glean) Â· [nasiko](https://github.com/sripaadvaliveru/nasiko) Â·
-[hydradb](https://github.com/sripaadvaliveru/hydradb) Â· [flexprice](https://github.com/sripaadvaliveru/flexprice)
+## 🏆 Distinctions
 
-## Aircraft specifications
+| YEAR | ACHIEVEMENT |
+| --- | --- |
+| **2025** | **Smart India Hackathon — Grand Finale Finalist** |
+| 2026 | Smart India Hackathon entrant — *Legal Metrology*, results pending |
+
+## ⚙️ System specifications
 
 | SPECIFICATION | VALUE |
 | --- | --- |
-| Crew | 1 â€” full-stack |
-| Range | Web Â· mobile Â· backend Â· data Â· CI/CD |
+| Role | Full-stack engineer · real-world problem solver |
 | Engines | Python, TypeScript, Java, JavaScript, Rust, Go |
-| Service ceiling | Hackathon deadline |
-| Fuel | Coffee â€” regenerable |
-| Autonomy | 100 % |
+| Domains | Gov-tech, LLM/agent tooling, campus & civic products |
+| Range | Web · mobile · backend · data · CI/CD |
 | Typical time to prototype | 6 h |
+| Fuel | Coffee — regenerable |
+| Autonomy | 100 % |
 | Checked baggage | 16 public repositories |
-| Payload | Real-world problems, unlimited |
-| Distinctions | Smart India Hackathon â€” Grand Finale finalist |
-| Operating base | GitHub â€” [@sripaadvaliveru](https://github.com/sripaadvaliveru) |
+| Service ceiling | Hackathon deadline |
 
-## The lounge
+## 📡 Uplink
 
-Collaborations, hackathon teams and real-world problems welcome â€” pull requests board at
+Collaborations, hackathon teams and real-world problems welcome — pull requests board at
 any time. The public QR verification portal needs no login at all.
+
+**Find me:** [@sripaadvaliveru](https://github.com/sripaadvaliveru)
 
 ---
 
 <div align="center">
 
-*Boarding passes issued on GitHub. Coffee sold separately.*
+*Panel auto-refreshes every 30 minutes via GitHub Actions.*
 
-**Sai Sripaad Valiveru** Â· Departures Board Â· 2026
+**Sai Sripaad Valiveru** · Mission Control · 2026
 
 </div>
-

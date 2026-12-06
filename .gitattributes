@@ -1,0 +1,14 @@
+# Normalise line endings so Windows checkouts never corrupt the
+# GitHub Actions workflow (a CRLF `run:` block breaks bash) and so the
+# SVG/README always reach GitHub exactly as authored.
+* text=auto
+
+*.md     text eol=lf
+*.svg    text eol=lf
+*.py     text eol=lf
+*.yml    text eol=lf
+*.yaml   text eol=lf
+
+# Never normalise binary-looking assets if any are added later.
+*.png    binary
+*.jpg    binary
